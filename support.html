@@ -55,38 +55,40 @@
         <a class="cta" href="mailto:sriyanshmundra@gmail.com?subject=Aahar%20Support%20Request">Email Support</a>
     </div>
 
+    <p>This page describes version 1.0.0 build 2 and later. Earlier beta builds may behave differently.</p>
     <h2>Frequently Asked Questions</h2>
 
     <div class="card">
         <h3>How does AI food scanning work?</h3>
-        <p>Take a photo of your meal and our AI (powered by Google Gemini and OpenAI) identifies the food items and estimates their nutritional content. The photo is processed in real-time and is not stored on any server.</p>
+        <p>Take a photo of your meal and our AI (powered by OpenAI) identifies the food items and estimates their nutritional content. Photos are sent only after confirmation. Aahar does not persist them on its server; OpenAI processing and retention policies apply.</p>
     </div>
 
     <div class="card">
         <h3>How accurate is the nutrition data?</h3>
-        <p>Our food database is sourced from peer-reviewed references including ICMR-NIN Indian Food Composition Tables (2017), USDA FoodData Central, FSSAI Nutritional Compendium (2024), and the Indian Nutrient Databank. AI estimates may vary — always verify for medical dietary needs.</p>
+        <p>The built-in food list and AI results provide estimates. Recipes, portions and preparation methods change nutritional values. Review and edit entries before saving; Aahar is not a medical or diagnostic service.</p>
     </div>
 
     <div class="card">
         <h3>Is my data private?</h3>
-        <p>Yes. All your nutrition logs, meals, and profile data are stored locally on your device. We don't have access to it. Only anonymous analytics (to improve the app) and optional feedback submissions are sent to our servers. See our <a href="privacy-policy.html">Privacy Policy</a> for full details.</p>
+        <p>Yes. All your nutrition logs, meals, and profile data are stored locally on your device. We don't have access to it. Optional AI requests, account information, usage limits and feedback involve our backend. Analytics collection is disabled in this release. See our <a href="privacy-policy.html">Privacy Policy</a> for full details.</p>
     </div>
 
     <div class="card">
         <h3>Can I use Aahar without signing in?</h3>
-        <p>Yes. Aahar works fully in guest mode. Google Sign-In is optional and only used to associate your feedback with an email address.</p>
+        <p>Manual tracking works without social sign-in. Optional Google or Apple sign-in identifies your account for online services. Online guest features use an anonymous Firebase account. Signing in does not enable cloud synchronization.</p>
     </div>
 
     <div class="card">
         <h3>How do I delete my data?</h3>
-        <p>Deleting the app from your device removes all local data immediately. If you've submitted feedback and want that deleted from our servers, email us and we'll handle it within 48 hours.</p>
+        <p>Use Profile → Delete Account and Local Data. Contact support for older feedback not linked to your account. Apple Health records and device backups are managed separately.</p>
     </div>
 
     <div class="card">
         <h3>The AI scan isn't recognizing my food correctly</h3>
-        <p>For best results: use good lighting, photograph from directly above, and ensure all food items are visible. If the AI misidentifies something, you can manually search and add the correct food from our database of 362+ Indian and global food items.</p>
+        <p>For best results: use good lighting, photograph from directly above, and ensure all food items are visible. If the AI misidentifies something, you can manually search and add the correct food from the built-in Indian and global food list.</p>
     </div>
 
+    <div class="card"><h3>What are the AI limits?</h3><p>Food lookup and photo scanning share five attempts per account per UTC day. AI can pause when the shared monthly service allowance is exhausted. Manual tracking remains available. Reinstalling or signing out may affect access to local records; keep your existing installation when updating.</p></div>
     <hr>
     <p style="font-size: 13px; color: #999;">Aahar — Calorie Tracker & Fitness<br>Version 1.0</p>
 </body>
